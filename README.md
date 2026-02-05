@@ -30,11 +30,11 @@ python computer-buddy-gui.py
 
 ## 项目结构
 ```
-.
+ComputerBuddy
 ├── computer-buddy-gui.py  # 主程序
-├── README.md              # 项目说明
 └── dist/                  # 打包产物
     └── computer-buddy-gui.exe
+├──README.md              # 项目说明
 ```
 
 ## 开发&打包

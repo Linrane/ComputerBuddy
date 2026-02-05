@@ -32,9 +32,8 @@ python computer-buddy-gui.py
 ## 项目结构
 ```
 ComputerBuddy
-├── computer-buddy-gui.py  # 主程序
-└── dist/                  # 打包产物
-    └── computer-buddy-gui.exe
+├──computer-buddy-gui.py  # 主程序
+├──computer-buddy-gui.exe # 打包
 ├──README.md              # 项目说明
 ```
 
